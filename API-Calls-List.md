@@ -1,6 +1,6 @@
 Details about body/param/query check this [https://stackoverflow.com/questions/25385559/rest-api-best-practices-args-in-query-string-vs-in-request-body](https://stackoverflow.com/questions/25385559/rest-api-best-practices-args-in-query-string-vs-in-request-body)
 
-**Recipe**
+## Recipe
 
 | Method Name | Endpoint | body/param/query | description | response |
 | --- | --- | --- | --- | --- |
@@ -13,70 +13,44 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
 | DEL | /api?id= | Query: recipe id | Delete one recipe | 200 |
 
 **Request recipe JSON object** (\*: required)
-
+```
 {
-
-name \*
-
-author \* (user id, provided in user JSON object)
-
-description
-
-datePosted \* (call something like Date())
-
-serving size
-
-picture
-
-tags[]
-
-prepTime
-
-cookTime
-
-difficulty
-
-ingredients[]
-
-steps[] \* (length \&gt;= 1)
-
+  name *
+  author * (user id, provided in user JSON object)
+  description
+  datePosted * (call something like Date())
+  serving size
+  picture
+  tags[]
+  prepTime
+  cookTime
+  difficulty
+  ingredients[]
+  steps[] * (length >= 1)
 }
+```
 
 **Response recipe JSON object**
-
+```
 {
-
-\_id
-
-name
-
-author
-
-description
-
-datePosted
-
-serving size
-
-picture
-
-tags[]
-
-prepTime
-
-cookTime
-
-difficulty
-
-ingredients[]
-
-steps[]\* (length \&gt;= 1)
-
-comments (some id or url or API to Disqus, check with Eric)
-
+  _id
+  name
+  author
+  description
+  datePosted
+  serving size
+  picture
+  tags[]
+  prepTime
+  cookTime
+  difficulty
+  ingredients[]
+  steps[] (length >= 1)
+  comments (some id or url or API to Disqus, check with Eric)
 }
+```
 
-**User**
+## User
 
 | Method Name | Endpoint | body/param/query | description | response |
 | --- | --- | --- | --- | --- |
@@ -86,19 +60,13 @@ comments (some id or url or API to Disqus, check with Eric)
 | DEL | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Delete recipe from saved list | 200 |
 
 **Response user JSON object**
-
+```
 {
-
-\_id
-
-username
-
-email
-
-imageURL
-
-savedRecipe[] (array of recipe id)
-
-myRecipe[] (array of recipe id)
-
+  _id
+  username
+  email
+  imageURL
+  savedRecipe[] (array of recipe id)
+  myRecipe[] (array of recipe id)
 }
+```

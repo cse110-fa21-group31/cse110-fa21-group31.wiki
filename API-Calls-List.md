@@ -55,7 +55,8 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
 | Method Name | Endpoint | body/param/query | description | response |
 | --- | --- | --- | --- | --- |
 | GET | /api/user/profile?id= | query:id | Get username by user id | Json object of User name |
-| GET | /api/user/{email} | Param: email | Get all data of one user by email. If user doesn&#39;t exist, create new user | Json object of user data |
+| GET | /api/user/:email | Param: email | Get all data of one user by email. If user doesn&#39;t exist, create new user | Json object of user data |
+| GET | /api/user/:id | Param: id | Get all data of one user by id. If user doesn&#39;t exist, return 404 | Json object of user data |
 | PUT | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Add recipe to saved | 200 |
 | DEL | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Delete recipe from saved list | 200 |
 

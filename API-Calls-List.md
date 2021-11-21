@@ -12,7 +12,7 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
 | PUT | /api | Body: recipe object | Put(update) one recipe | 200 |
 | DEL | /api?id= | Query: recipe id | Delete one recipe | 200 |
 
-**Request recipe JSON object** (\*: required)
+**Request to create new recipe JSON object** (\*: required)
 ```
 {
   name *
@@ -21,12 +21,31 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
   datePosted * (call something like Date())
   serving size
   image
-  tags[]
+  tags[string]
   prepTime
   cookTime
   difficulty
-  ingredients[]
-  steps[] * (length >= 1)
+  ingredients[string]
+  steps[string] * (length >= 1)
+}
+```
+
+**Request to update a recipe JSON object** (\*: required)  
+If an optional field is not provided, back end won't update in database
+```
+{
+  id *
+  name
+  description
+  datePosted * (call a new Date())
+  serving size
+  image
+  tags[string]
+  prepTime
+  cookTime
+  difficulty
+  ingredients[string]
+  steps[string] * (length >= 1)
 }
 ```
 
@@ -40,13 +59,13 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
   datePosted
   serving size
   image
-  tags[]
+  tags[string]
   prepTime
   cookTime
   difficulty
-  ingredients[]
-  steps[] (length >= 1)
-  comments (check format with Eric)
+  ingredients[string]
+  steps[string] (length >= 1)
+  comments[string] (check data type with Eric)
 }
 ```
 
@@ -54,8 +73,8 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
 
 | Method Name | Endpoint | body/param/query | description | response |
 | --- | --- | --- | --- | --- |
-| GET | /api/user/:id | param: id | Get username by user id. If user doesn't exist, return 404 | Json object of user data |
-| POST | /api/user?email= | query: email, body: user profile Json object | Get all data of one user by email. If user doesn&#39;t exist, create new user | Json object of user data |,
+| GET | /api/user?id= | param: id | Get username by user id. If user doesn't exist, return 404 | Json object of user data |
+| POST | /api/user?email= | query: email, body: user profile Json object | Get all data of one user by email. If user doesn&#39;t exist, create new user | Json object of user data |
 | PUT | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Add recipe to saved | 200 |
 | DEL | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Delete recipe from saved list | 200 |
 
@@ -80,3 +99,6 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
   myRecipe[] (array of recipe id)
 }
 ```
+
+## Comment
+More research necessary to determine how this would work. 

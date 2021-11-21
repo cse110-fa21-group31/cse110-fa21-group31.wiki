@@ -20,7 +20,7 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
   description
   datePosted * (call something like Date())
   serving size
-  picture
+  image
   tags[]
   prepTime
   cookTime
@@ -39,7 +39,7 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
   description
   datePosted
   serving size
-  picture
+  image
   tags[]
   prepTime
   cookTime

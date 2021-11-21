@@ -75,8 +75,8 @@ If an optional field is not provided, back end won't update in database
 | --- | --- | --- | --- | --- |
 | GET | /api/user?id= | param: id | Get username by user id. If user doesn't exist, return 404 | Json object of user data |
 | POST | /api/user?email= | query: email, body: user profile Json object | Get all data of one user by email. If user doesn&#39;t exist, create new user | Json object of user data |
-| PUT | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Add recipe to saved | 200 |
-| DEL | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Delete recipe from saved list | 200 |
+| PUT | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Add recipe to saved | Updated user Json object |
+| DEL | /api/user/saved?userId={}&amp;recipeId={} | Query: user id and recipe id | Delete recipe from saved list | Updated user Json object|
 
 **Request user JSON object**
 (Everything from Google API)  

@@ -45,7 +45,7 @@ If an optional field is not provided, back end won't update in database
   cookTime
   difficulty
   ingredients[string]
-  steps[string] * (length >= 1)
+  steps[string] 
 }
 ```
 

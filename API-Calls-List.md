@@ -8,7 +8,7 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
 | GET | /api?id= | Query: id | Get recipe by Id | One recipe JSON object |
 | GET | /api/search?name= | Query: name | Get recipes by name | Array of recipe JSON objects |
 | GET | /api/search?name=&tags= | Query: name(string)tags(array of string) | Get recipes by search | Array of recipe JSON objects |
-| POST | /api | Body: recipe object | Post(create) one recipe | 200 |
+| POST | /api | Body: recipe object | Post(create) one recipe | One recipe JSON object |
 | PUT | /api | Body: recipe object | Put(update) one recipe | 200 |
 | DEL | /api?id= | Query: recipe id | Delete one recipe | 200 |
 

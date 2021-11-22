@@ -78,22 +78,22 @@ const params = "<param1>=<value1>&<param2>=<value2>
 // ie "name=cookie&tag=halloween"
 
 const url='http://127.0.0.1:3030/api/search?'+params;
-    let response = await fetch(url, {
-        method: 'POST', // *GET, POST, PUT, DELETE, etc.
-        body: JSON.stringify(newRecipe)
-        // Note that body is only needed for POST/PUT, to insert new
-        // information into the database. Omit for GET
-    })
-    .then((response) => response.json())
-    .then((data) => {
-        console.log("Search Results:");
-        console.log(data);
-        return data
-    })
-    .catch((err) => {
-        console.log('Error searching for recipes');
-        reject(err);
-    });
+let response = await fetch(url, {
+    method: 'POST', // *GET, POST, PUT, DELETE, etc.
+    body: JSON.stringify(newRecipe)
+    // Note that body is only needed for POST/PUT, to insert new
+    // information into the database. Omit for GET
+})
+.then((response) => response.json())
+.then((data) => {
+    console.log("Search Results:");
+    console.log(data);
+    return data
+})
+.catch((err) => {
+    console.log('Error searching for recipes');
+    reject(err);
+});
 ```
 
 ## User

@@ -19,7 +19,7 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
   author * (user id, provided in user JSON object)
   description
   datePosted * (call something like Date())
-  serving size
+  servingSize
   image
   tags[string]
   cookTime
@@ -37,7 +37,7 @@ If an optional field is not provided, back end won't update in database
   name
   description
   datePosted * (call a new Date())
-  serving size
+  servingSize
   image
   tags[string]
   cookTime
@@ -55,7 +55,7 @@ If an optional field is not provided, back end won't update in database
   author (string of username)
   description
   datePosted
-  serving size
+  servingSize
   image
   tags[string]
   cookTime

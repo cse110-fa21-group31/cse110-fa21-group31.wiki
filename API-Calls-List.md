@@ -71,10 +71,10 @@ If an optional field is not provided, back end won't update in database
 ```
 let newRecipe = {}
 
-const params = "<param1>=<value1>&<param2>=<value2>
+const query = "<key1>=<value1>&<key2>=<value2>
 // ie "name=cookie&tag=halloween"
 
-const url='http://127.0.0.1:3030/api/search?'+params;
+const url='http://127.0.0.1:3030/api/search?'+query;
 let response = await fetch(url, {
     method: 'POST', // *GET, POST, PUT, DELETE, etc.
     body: JSON.stringify(newRecipe)

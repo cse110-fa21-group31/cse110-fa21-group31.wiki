@@ -22,10 +22,9 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
   serving size
   image
   tags[string]
-  prepTime
   cookTime
   difficulty
-  ingredients[string]
+  ingredients[{string:quantity}]
   steps[string] * (length >= 1)
 }
 ```
@@ -41,10 +40,9 @@ If an optional field is not provided, back end won't update in database
   serving size
   image
   tags[string]
-  prepTime
   cookTime
   difficulty
-  ingredients[string]
+  ingredients[{string:quantity}]
   steps[string] 
 }
 ```
@@ -60,10 +58,9 @@ If an optional field is not provided, back end won't update in database
   serving size
   image
   tags[string]
-  prepTime
   cookTime
   difficulty
-  ingredients[string]
+  ingredients[{string:quantity}]
   steps[string] (length >= 1)
   comments[string] (check data type with Eric)
 }

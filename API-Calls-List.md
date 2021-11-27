@@ -5,7 +5,7 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
 | Method Name | Endpoint | body/param/query | description | response |
 | --- | --- | --- | --- | --- |
 | GET | /api?id= | Query: id(string) | Get recipe by Id | One recipe JSON object |
-| GET | /api?ids= | Query: ids(array of string) | Get recipes by Id | Array of recipe JSON objects |
+| GET | /api?ids= | Query: ids(string of comma separated ids) | Get recipes by Id | Array of recipe JSON objects |
 | GET | /api?name=&tags=&page= | Query: name(optional, string), tags(optional, array of string), page(optional, int) | Get recipes by search | Array of recipe JSON objects |
 | POST | /api | Body: recipe object | Post(create) one recipe | One recipe JSON object |
 | PUT | /api | Body: recipe object | Put(update) one recipe | 200 |

@@ -73,10 +73,10 @@ let newRecipe = {}
 const query = "<key1>=<value1>&<key2>=<value2>
 // ie "name=cookie&tag=halloween"
 
-const url='http://127.0.0.1:3030/api/search?'+query;
+const url='http://127.0.0.1:3030/api?'+query;
 let response = await fetch(url, {
-    method: 'POST', // *GET, POST, PUT, DELETE, etc.
-    body: JSON.stringify(newRecipe)
+    method: 'GET', // *GET, POST, PUT, DELETE, etc.
+    // body: JSON.stringify(newRecipe)
     // Note that body is only needed for POST/PUT, to insert new
     // information into the database. Omit for GET
 })

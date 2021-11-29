@@ -1,4 +1,3 @@
-## Current redirect logic:
 1. enter the app --> homePage
 2. When a recipeCard is clicked in homePage--> recipeDetailPage
    1. When the update button is clicked--> editPage (should be merged into createPage).

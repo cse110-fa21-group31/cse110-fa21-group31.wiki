@@ -42,7 +42,7 @@ If an optional field is not provided, back end won't update in database
   tags[string]
   cookTime
   difficulty
-  ingredients[{string:quantity}]
+  ingredients{ingredient1: quantity, ingredient2: quantity}
   steps[string] 
 }
 ```

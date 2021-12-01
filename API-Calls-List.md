@@ -24,7 +24,7 @@ Details about body/param/query check this [https://stackoverflow.com/questions/2
   tags[string]
   cookTime
   difficulty
-  ingredients[{string:quantity}]
+  ingredients{ingredientString: quantityString, ingredientString: quantityString}
   steps[string] * (length >= 1)
 }
 ```
@@ -42,7 +42,7 @@ If an optional field is not provided, back end won't update in database
   tags[string]
   cookTime
   difficulty
-  ingredients{ingredient1: quantity, ingredient2: quantity}
+  ingredients{ingredientString: quantityString, ingredientString: quantityString}
   steps[string] 
 }
 ```
@@ -60,7 +60,7 @@ If an optional field is not provided, back end won't update in database
   tags[string]
   cookTime
   difficulty
-  ingredients[{string:quantity}]
+  ingredients{ingredientString: quantityString, ingredientString: quantityString}
   steps[string] (length >= 1)
   comments[string] (check data type with Eric)
 }
